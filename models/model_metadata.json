@@ -1,0 +1,15 @@
+{
+    "project": "AIRSENSE-AI",
+    "model_name": "Hist Gradient Boosting Regressor",
+    "configuration": "HGB_Conservative",
+    "max_iter": 250,
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 15,
+    "l2_regularization": 1,
+    "test_MAE": 17.7407,
+    "test_RMSE": 30.2723,
+    "test_R2": 0.9152,
+    "test_records": 8832,
+    "saved_at": "2026-12-30T18:15:43.557008",
+    "preprocessing_included": true
+}
