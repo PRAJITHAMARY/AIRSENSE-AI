@@ -16,9 +16,9 @@
 <img src="https://img.shields.io/badge/ML-HIST%20GRADIENT%20BOOSTING-9B86BD?style=for-the-badge&labelColor=15171C"/>
 <img src="https://img.shields.io/badge/INTERFACE-STREAMLIT-C78375?style=for-the-badge&labelColor=15171C"/>
 
-<br/><br/>
+<br/>
+</div>
 
----
 
 ## 🌍 PROJECT OVERVIEW
 
