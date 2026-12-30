@@ -18,14 +18,6 @@
 
 <br/><br/>
 
-[Overview](#-project-overview) •
-[Features](#-key-features) •
-[Performance](#-model-performance) •
-[Workflow](#-technical-workflow) •
-[Installation](#-installation)
-
-</div>
-
 ---
 
 ## 🌍 PROJECT OVERVIEW
